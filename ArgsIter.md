@@ -1,0 +1,32 @@
+```
+namespace lambda_options
+{
+	template <typename Char = char>
+	class ArgsIter {
+	public:
+		typedef std::basic_string<Char> String;
+
+		size_t Index () const;
+
+		ArgsIter & operator++ ();
+
+		ArgsIter operator++ (int);
+
+		bool operator== (ArgsIter const & other) const;
+
+		bool operator!= (ArgsIter const & other) const;
+
+		bool operator< (ArgsIter const & other) const;
+
+		bool operator> (ArgsIter const & other) const;
+
+		bool operator<= (ArgsIter const & other) const;
+
+		bool operator>= (ArgsIter const & other) const;
+
+		String const & operator* () const;
+
+		String const * operator-> () const;
+	};
+}
+```
