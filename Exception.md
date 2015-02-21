@@ -10,4 +10,4 @@ namespace lambda_options
 }
 ```
 
-The base exception class used by all thrown objects in the [lambda-options](../..) toolkit.
+The base exception class used by all thrown objects in the [lambda-options](..) toolkit.
