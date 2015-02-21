@@ -1,3 +1,4 @@
+Note: Documentation is still a work in progress, but it is fairly complete.
 
 <pre>class <a href="LambdaOptions">LambdaOptions</a>&lt;Char&gt;;
 class LambdaOptions&lt;Char&gt;::<a href="ParseContext">ParseContext</a>;
