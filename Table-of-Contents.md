@@ -1,5 +1,3 @@
-# Table of Contents
-
 
 <pre>class <a href="LambdaOptions">LambdaOptions</a>&lt;Char&gt;;
 class LambdaOptions&lt;Char&gt;::<a href="ParseContext">ParseContext</a>;
