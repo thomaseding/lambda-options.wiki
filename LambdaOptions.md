@@ -8,22 +8,22 @@ public:
 	class <a href="Keyword">Keyword</a>;
 	class <a href="ParseContext">ParseContext</a>;
 
-	<a href="#LambdaOptions">LambdaOptions</a> ();
+	<a href="#lambdaoptionscharlambdaoptions-">LambdaOptions</a> ();
 
 	template &lt;typename Func&gt;
-	void <a href="#AddOption1">AddOption</a> (String const &amp; keyword, Func const &amp; func);
+	void <a href="#void-lambdaoptionscharaddoption-string-const--keyword-func-const--func">AddOption</a> (String const &amp; keyword, Func const &amp; func);
 
 	template &lt;typename Func&gt;
-	void <a href="#AddOption2">AddOption</a> (Keyword const &amp; keyword, Func const &amp; func);
+	void <a href="#void-lambdaoptionscharaddoption-keyword-const--keyword-func-const--func">AddOption</a> (Keyword const &amp; keyword, Func const &amp; func);
 
 	template &lt;typename StringIter&gt;
-	ParseContext <a href="#CreateParseContext">CreateParseContext</a> (StringIter begin, StringIter end) ;const;
+	ParseContext <a href="#parsecontext-lambdaoptionscharcreateparsecontext-stringiter-begin-stringiter-end-const">CreateParseContext</a> (StringIter begin, StringIter end) ;const;
 
-	String <a href="#HelpDescription1">HelpDescription</a> () const;
+	String <a href="#string-lambdaoptionscharhelpdescription--const">HelpDescription</a> () const;
 
-	String <a href="#HelpDescription2">HelpDescription</a> (FormatConfig const &amp; config) const;
+	String <a href="#string-lambdaoptionscharhelpdescription-formatconfig-const--config-const">HelpDescription</a> (FormatConfig const &amp; config) const;
 
-	void <a href="#SetGroupPriority">SetGroupPriority</a> (String const &amp; group, int priority);
+	void <a href="#void-lambdaoptionscharsetgrouppriority-string-const--group-int-priority">SetGroupPriority</a> (String const &amp; group, int priority);
 };</pre>
 
 
