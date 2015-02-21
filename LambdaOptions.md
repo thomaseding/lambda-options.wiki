@@ -43,6 +43,8 @@ Adds an option to the `LambdaOptions` object. When option parsing is performed, 
 
   Throws [`lambda_options::OptionException`](OptionException) when the option to be added conflicts with an existing option.
 
+  * See also: [`Keyword`](Keyword)
+
 ----
 * <h6><code>ParseContext LambdaOptions&lt;Char&gt;::CreateParseContext (StringIter begin, StringIter end) const</code></h6>
 Creates a new [`ParseContext`](ParseContext) for parsing the arguments given by the range `[begin, end)`.
