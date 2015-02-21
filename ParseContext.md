@@ -30,4 +30,4 @@ Runs the parse context against the arguments given by [`Args`](#stdvectorstring-
 * <h6><code>std::vector&lt;String&gt; const &amp; LambdaOptions&lt;Char&gt;::ParseContext::Args () const</code></h6>
 Returns the arguments that were used to create this parse context.
 
-  Refer to [`LambdaOptions<Char>::CreateParseContext`](LambdaOptions#lambdaoptionscharlambdaoptions-).
+  Refer to [`LambdaOptions<Char>::CreateParseContext`](LambdaOptions#parsecontext-lambdaoptionscharcreateparsecontext-stringiter-begin-stringiter-end-const).
