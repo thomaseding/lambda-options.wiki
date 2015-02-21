@@ -13,5 +13,5 @@ Specialize this class if you want to support parsing of a custom type. If this c
 
 ----
 * <h6><code>bool lambda_options::RawParser&lt;Char, T&gt;::operator() (ParseState&lt;Char&gt; &amp; parseState, void * rawMemory)</code></h6>
-Placement-new constructs an object `T` into `rawMemory` if and only if this function returns true.
+Placement-new constructs an object `T` into `rawMemory` if and only if this function returns `true`.
   * See also: [`ParseState`](ParseState).
