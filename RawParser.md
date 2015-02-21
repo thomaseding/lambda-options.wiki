@@ -19,7 +19,7 @@ This class is already specialized for the following types `T` with `Char = char 
 * `double`
 * `Char`
 * `std::basic_string<Char>`
-* `std::array<T, N>` (Any size_t value of N.)
+* `std::array<T, N>`
 
 
 ----
