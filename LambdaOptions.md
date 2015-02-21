@@ -41,6 +41,8 @@ Equivalent to calling `AddOption(Keyword(keyword), func)`.
 * <h6><code>void LambdaOptions&lt;Char&gt;::AddOption (Keyword const &amp; keyword, Func const &amp; func)</code></h6>
 Adds an option to the `LambdaOptions` object. When option parsing is performed, the added option will be matched if `keyword`'s name is matched and the following command-line arguments can be successfully parsed to the arguments `func` accepts. If the option is matched, `func` will be called with the parsed arguments.
 
+  `func` must return `void` or [`lambda_options::ParseResult`](ParseResult). If the function returns `void`, it behaves as if `lambda_options::ParseResult::Accept` was returned.
+
   Throws [`lambda_options::OptionException`](OptionException) when the option to be added conflicts with an existing option.
 
   * See also: [`Keyword`](Keyword)
