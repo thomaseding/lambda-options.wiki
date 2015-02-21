@@ -16,3 +16,5 @@ namespace lambda_options
 	};
 }
 ```
+
+See also: [`Parse`](Parse)
