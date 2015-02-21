@@ -28,32 +28,32 @@ public:
 
 
 ----
-* <h6 id="LambdaOptions"><code>LambdaOptions&lt;Char&gt;::LambdaOptions ()</code></h6>
+* <h6><code>LambdaOptions&lt;Char&gt;::LambdaOptions ()</code></h6>
 Creates an empty `LambdaOptions` object.
 
 
 ----
-* <h6 id="AddOption1"><code>void LambdaOptions&lt;Char&gt;::AddOption (String const &amp; keyword, Func const &amp; func)</code></h6>
+* <h6><code>void LambdaOptions&lt;Char&gt;::AddOption (String const &amp; keyword, Func const &amp; func)</code></h6>
 Equivalent to calling `AddOption(Keyword(keyword), func)`.
 
 
 ----
-* <h6 id="AddOption2"><code>void LambdaOptions&lt;Char&gt;::AddOption (Keyword const &amp; keyword, Func const &amp; func)</code></h6>
+* <h6><code>void LambdaOptions&lt;Char&gt;::AddOption (Keyword const &amp; keyword, Func const &amp; func)</code></h6>
 Adds an option to the `LambdaOptions` object. When option parsing is performed, the added option will be matched if `keyword`'s name is matched and the following command-line arguments can be successfully parsed to the arguments `func` accepts. If the option is matched, `func` will be called with the parsed arguments.
 
 
 ----
-* <h6 id="CreateParseContext"><code>ParseContext LambdaOptions&lt;Char&gt;::CreateParseContext (StringIter begin, StringIter end) const</code></h6>
+* <h6><code>ParseContext LambdaOptions&lt;Char&gt;::CreateParseContext (StringIter begin, StringIter end) const</code></h6>
 Creates a new [`ParseContext`](ParseContext) for parsing the arguments given by the range `[begin, end)`.
 
 
 ----
-* <h6 id="HelpDescription1"><code>String LambdaOptions&lt;Char&gt;::HelpDescription () const</code></h6>
+* <h6><code>String LambdaOptions&lt;Char&gt;::HelpDescription () const</code></h6>
 Equivalent to calling `HelpDescription(FormatConfig())`.
 
 
 ----
-* <h6 id="HelpDescription2"><code>String LambdaOptions&lt;Char&gt;::HelpDescription (FormatConfig const &amp; config) const</code></h6>
+* <h6><code>String LambdaOptions&lt;Char&gt;::HelpDescription (FormatConfig const &amp; config) const</code></h6>
 Returns a formatted help description given by the options added to `LambdaOptions` and `FormatConfig`.
 
   Refer to [`Keyword`](Keyword) for the members that describe an option.
@@ -62,5 +62,5 @@ Returns a formatted help description given by the options added to `LambdaOption
 
 
 ----
-* <h6 id="SetGroupPriority"><code>void LambdaOptions&lt;Char&gt;::SetGroupPriority (String const &amp; group, int priority)</code></h6>
+* <h6><code>void LambdaOptions&lt;Char&gt;::SetGroupPriority (String const &amp; group, int priority)</code></h6>
 When determining the order that `Keyword`s are displayed through `HelpDescription`, they are grouped by their according `group` member's priority. Lower priority values are displayed before higher priority values. If a group has no priority, it is defaulted to the maximum `int` value.
