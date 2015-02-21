@@ -56,9 +56,9 @@ Equivalent to calling `HelpDescription(FormatConfig())`.
 * <h6 id="HelpDescription2"><code>String LambdaOptions&lt;Char&gt;::HelpDescription (FormatConfig const &amp; config) const</code></h6>
 Returns a formatted help description given by the options added to `LambdaOptions` and `FormatConfig`.
 
-  Refer to `Keyword` for the members that describe an option.
+  Refer to [`Keyword`](Keyword) for the members that describe an option.
 
-  Refer to `FormatConfig` to control how the description is formatted.
+  Refer to [`FormatConfig`](FormatConfig) to control how the description is formatted.
 
 
 ----
