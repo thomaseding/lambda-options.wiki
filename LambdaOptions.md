@@ -44,7 +44,7 @@ Adds an option to the `LambdaOptions` object. When option parsing is performed, 
 
 ----
 * <h6 id="CreateParseContext"><code>ParseContext LambdaOptions&lt;Char&gt;::CreateParseContext (StringIter begin, StringIter end) const</code></h6>
-Creates a new `ParseContext` for parsing the arguments given by the range `[begin, end)`.
+Creates a new [`ParseContext`](ParseContext) for parsing the arguments given by the range `[begin, end)`.
 
 
 ----
