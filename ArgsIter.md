@@ -25,4 +25,4 @@ namespace lambda_options
 }
 ```
 
-See also: [`ArgsIter`](ArgsIter)
+See also: [`ParseState`](ParseState)
