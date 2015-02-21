@@ -24,3 +24,5 @@ namespace lambda_options
 	};
 }
 ```
+
+See also: [`ArgsIter`](ArgsIter)
