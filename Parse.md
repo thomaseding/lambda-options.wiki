@@ -7,3 +7,5 @@ namespace lambda_options
 ```
 
 Initializes the `Maybe<T>` `out` parameter to a valid `T` if and only if this function returns `true`.
+
+See also: [`RawParse`](RawParse)
