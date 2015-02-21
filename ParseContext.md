@@ -20,7 +20,7 @@ Objects of the `LambdaOptions<Char>::ParseContext` class are created by [`Lambda
 * <h6><code>void LambdaOptions&lt;Char&gt;::ParseContext::Run ()</code></h6>
 Runs the parse context against the arguments given by [`Args`](#stdvectorstring-const--lambdaoptionscharparsecontextargs--const) with the options added to the `LambdaOptions<Char>` instance that created this parse context.
 
-  This function throws a [`lambda_options::ParseFailedException`](ParseFailedException) if not successful.
+  Throws [`lambda_options::ParseFailedException`](ParseFailedException) if not successful.
 
 
 ----
