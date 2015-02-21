@@ -14,4 +14,4 @@ namespace lambda_options
 }
 ```
 
-See also: [`Exception`](Exception).
+* See also: [`Exception`](Exception).
