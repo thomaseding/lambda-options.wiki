@@ -13,3 +13,5 @@ namespace lambda_options
 	};
 }
 ```
+
+See also [`Exception`](Exception).
