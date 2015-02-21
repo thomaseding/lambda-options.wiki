@@ -1,19 +1,16 @@
-```
-template <typename Char>
-class LambdaOptions<Char>::ParseContext {
+<pre>template &lt;typename Char&gt;
+class LambdaOptions&lt;Char&gt;::ParseContext {
 public:
-	ParseContext (ParseContext const &) = delete;
-	void operator= (ParseContext const &) = delete;
+	ParseContext (ParseContext const &amp;) = delete;
+	void operator= (ParseContext const &amp;) = delete;
 
-	ParseContext (ParseContext && other);
+	ParseContext (ParseContext &amp;&amp; other);
+	ParseContext &amp; operator= (ParseContext &amp;&amp; other);
 
-	ParseContext & operator= (ParseContext && other);
+	void <a href="#void-lambdaoptionscharparsecontextrun-">Run</a> ();
 
-	void Run ();
-
-	std::vector<String> const & Args () const;
-};
-```
+	std::vector&lt;String&gt; const &amp; <a href="#stdvectorstring-const--lambdaoptionscharparsecontextargs--const">Args</a> () const;
+};</pre>
 
 
 Objects of the `LambdaOptions<Char>::ParseContext` class are created by [`LambdaOptions<Char>::CreateParseContext`](LambdaOptions#lambdaoptionscharlambdaoptions-).
