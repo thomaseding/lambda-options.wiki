@@ -1,11 +1,11 @@
 <pre>template &lt;typename Char&gt;
 class LambdaOptions&lt;Char&gt;::FormatConfig {
 public:
-	<a href="">FormatConfig</a> ();
+	<a href="#lambdaoptionscharformatconfigformatconfig-">FormatConfig</a> ();
 
 public:
-	size_t <a href="">maxWidth</a>;
-	std::vector&lt;String&gt; <a href="">groupFilter</a>;
+	size_t <a href="#size_t-lambdaoptionscharformatconfigmaxwidth">maxWidth</a>;
+	std::vector&lt;String&gt; <a href="#stdvectorstring-lambdaoptionscharformatconfiggroupfilter">groupFilter</a>;
 };</pre>
 
 
