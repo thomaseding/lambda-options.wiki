@@ -1,16 +1,19 @@
-<pre>template &lt;typename Char&gt;
-class ParseContext&lt;Char&gt; {
-public:
-	ParseContext (ParseContext const &amp;) = delete;
-	void operator= (ParseContext const &amp;) = delete;
+<pre>namespace lambda_options
+{
+	template &lt;typename Char&gt;
+	class ParseContext&lt;Char&gt; {
+	public:
+		ParseContext (ParseContext const &amp;) = delete;
+		void operator= (ParseContext const &amp;) = delete;
 
-	ParseContext (ParseContext &amp;&amp; other);
-	ParseContext &amp; operator= (ParseContext &amp;&amp; other);
+		ParseContext (ParseContext &amp;&amp; other);
+		ParseContext &amp; operator= (ParseContext &amp;&amp; other);
 
-	void <a href="#void-parsecontextcharrun-">Run</a> ();
+		void <a href="#void-parsecontextcharrun-">Run</a> ();
 
-	std::vector&lt;String&gt; const &amp; <a href="#stdvectorstring-const--parsecontextcharargs--const">Args</a> () const;
-};</pre>
+		std::vector&lt;String&gt; const &amp; <a href="#stdvectorstring-const--parsecontextcharargs--const">Args</a> () const;
+	};
+}</pre>
 
 
 Objects of the `ParseContext<Char>` class are created by [`Options<Char>::CreateParseContext`](Options#parsecontextchar-optionscharcreateparsecontext-stringiter-begin-stringiter-end-const).
