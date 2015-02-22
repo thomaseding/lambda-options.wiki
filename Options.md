@@ -1,23 +1,26 @@
-<pre>template &lt;typename Char = char&gt;
-class Options {
-public:
-	<a href="#optionscharoptions-">Options</a> ();
+<pre>namespace lambda_options
+{
+	template &lt;typename Char = char&gt;
+	class Options {
+	public:
+		<a href="#optionscharoptions-">Options</a> ();
 
-	template &lt;typename Func&gt;
-	void <a href="#void-optionscharaddoption-string-const--keyword-func-const--func">AddOption</a> (String const &amp; keyword, Func const &amp; func);
+		template &lt;typename Func&gt;
+		void <a href="#void-optionscharaddoption-string-const--keyword-func-const--func">AddOption</a> (String const &amp; keyword, Func const &amp; func);
 
-	template &lt;typename Func&gt;
-	void <a href="#void-optionscharaddoption-keyword-const--keyword-func-const--func">AddOption</a> (Keyword const &amp; keyword, Func const &amp; func);
+		template &lt;typename Func&gt;
+		void <a href="#void-optionscharaddoption-keyword-const--keyword-func-const--func">AddOption</a> (Keyword const &amp; keyword, Func const &amp; func);
 
-	template &lt;typename StringIter&gt;
-	ParseContext&lt;Char&gt; <a href="#parsecontextchar-optionscharcreateparsecontext-stringiter-begin-stringiter-end-const">CreateParseContext</a> (StringIter begin, StringIter end) const;
+		template &lt;typename StringIter&gt;
+		ParseContext&lt;Char&gt; <a href="#parsecontextchar-optionscharcreateparsecontext-stringiter-begin-stringiter-end-const">CreateParseContext</a> (StringIter begin, StringIter end) const;
 
-	String <a href="#string-optionscharhelpdescription--const">HelpDescription</a> () const;
+		String <a href="#string-optionscharhelpdescription--const">HelpDescription</a> () const;
 
-	String <a href="#string-optionscharhelpdescription-formattingconfig-const--config-const">HelpDescription</a> (FormattingConfig const &amp; config) const;
+		String <a href="#string-optionscharhelpdescription-formattingconfig-const--config-const">HelpDescription</a> (FormattingConfig const &amp; config) const;
 
-	void <a href="#void-optionscharsetgrouppriority-string-const--group-int-priority">SetGroupPriority</a> (String const &amp; group, int priority);
-};</pre>
+		void <a href="#void-optionscharsetgrouppriority-string-const--group-int-priority">SetGroupPriority</a> (String const &amp; group, int priority);
+	};
+}</pre>
 
 
 ----
