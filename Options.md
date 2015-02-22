@@ -41,7 +41,7 @@ Adds an option to the `Options` object. When option parsing is performed, the ad
   * See also: [`Keyword`](Keyword)
 
 ----
-* <h6><code>ParseContext&ltChar&gt; Options&lt;Char&gt;::CreateParseContext (StringIter begin, StringIter end) const</code></h6>
+* <h6><code>ParseContext&lt;Char&gt; Options&lt;Char&gt;::CreateParseContext (StringIter begin, StringIter end) const</code></h6>
 Creates a new [`ParseContext`](ParseContext) for parsing the arguments given by the range `[begin, end)`.
 
 
