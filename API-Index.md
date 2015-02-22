@@ -2,10 +2,10 @@ Note: Documentation is still a work in progress, but it is fairly complete.
 
 <pre>namespace lambda_options
 {
-	class <a href="Options">Options&lt;Char&gt;</a>&lt;Char&gt;;
-	class <a href="ParseContext">ParseContext&lt;Char&gt;</a>;
-	class <a href="Keyword">Keyword&lt;Char&gt;</a>;
-	class <a href="FormattingConfig">FormattingConfig&lt;Char&gt;</a>;
+	class <a href="Options">Options</a>&lt;Char&gt;;
+	class <a href="ParseContext">ParseContext</a>&lt;Char&gt;;
+	class <a href="Keyword">Keyword</a>&lt;Char&gt;;
+	class <a href="FormattingConfig">FormattingConfig</a>&lt;Char&gt;;
 
 	class <a href="Exception">Exception</a>;
 	class <a href="IteratorException">IteratorException</a>;
