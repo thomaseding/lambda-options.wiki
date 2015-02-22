@@ -1,14 +1,7 @@
 <pre>template &lt;typename Char = char&gt;
 class Options {
 public:
-	typedef Char char_type;
-	typedef std::basic_string&lt;Char&gt; String;
-
-	class <a href="FormattingConfig">FormattingConfig</a>;
-	class <a href="Keyword">Keyword</a>;
-	class <a href="ParseContext">ParseContext</a>;
-
-	<a href="#lambdaoptionscharlambdaoptions-">LambdaOptions</a> ();
+	<a href="#lambdaoptionscharlambdaoptions-">Options</a> ();
 
 	template &lt;typename Func&gt;
 	void <a href="#void-lambdaoptionscharaddoption-string-const--keyword-func-const--func">AddOption</a> (String const &amp; keyword, Func const &amp; func);
