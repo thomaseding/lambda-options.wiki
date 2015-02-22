@@ -3,7 +3,7 @@ Note: Documentation is still a work in progress, but it is fairly complete.
 <pre>class <a href="LambdaOptions">LambdaOptions</a>&lt;Char&gt;;
 class LambdaOptions&lt;Char&gt;::<a href="ParseContext">ParseContext</a>;
 class LambdaOptions&lt;Char&gt;::<a href="Keyword">Keyword</a>;
-class LambdaOptions&lt;Char&gt;::<a href="FormatConfig">FormatConfig</a>;
+class LambdaOptions&lt;Char&gt;::<a href="FormattingConfig">FormattingConfig</a>;
 
 namespace lambda_options
 {
