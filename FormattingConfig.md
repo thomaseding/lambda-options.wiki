@@ -1,7 +1,7 @@
 <pre>template &lt;typename Char&gt;
 class LambdaOptions&lt;Char&gt;::FormattingConfig {
 public:
-	<a href="#lambdaoptionscharformatconfigformattingconfig-">FormattingConfig</a> ();
+	<a href="#lambdaoptionscharformattingconfigformattingconfig-">FormattingConfig</a> ();
 
 public:
 	size_t <a href="#size_t-lambdaoptionscharformattingconfigmaxwidth">maxWidth</a>;
