@@ -4,7 +4,7 @@ public:
 	typedef Char char_type;
 	typedef std::basic_string&lt;Char&gt; String;
 
-	class <a href="FormatConfig">FormatConfig</a>;
+	class <a href="FormattingConfig">FormattingConfig</a>;
 	class <a href="Keyword">Keyword</a>;
 	class <a href="ParseContext">ParseContext</a>;
 
@@ -21,7 +21,7 @@ public:
 
 	String <a href="#string-lambdaoptionscharhelpdescription--const">HelpDescription</a> () const;
 
-	String <a href="#string-lambdaoptionscharhelpdescription-formatconfig-const--config-const">HelpDescription</a> (FormatConfig const &amp; config) const;
+	String <a href="#string-lambdaoptionscharhelpdescription-formattingconfig-const--config-const">HelpDescription</a> (FormattingConfig const &amp; config) const;
 
 	void <a href="#void-lambdaoptionscharsetgrouppriority-string-const--group-int-priority">SetGroupPriority</a> (String const &amp; group, int priority);
 };</pre>
@@ -54,16 +54,16 @@ Creates a new [`ParseContext`](ParseContext) for parsing the arguments given by 
 
 ----
 * <h6><code>String LambdaOptions&lt;Char&gt;::HelpDescription () const</code></h6>
-Equivalent to calling `HelpDescription(FormatConfig())`.
+Equivalent to calling `HelpDescription(FormattingConfig())`.
 
 
 ----
-* <h6><code>String LambdaOptions&lt;Char&gt;::HelpDescription (FormatConfig const &amp; config) const</code></h6>
-Returns a formatted help description given by the options added to `LambdaOptions` and `FormatConfig`.
+* <h6><code>String LambdaOptions&lt;Char&gt;::HelpDescription (FormattingConfig const &amp; config) const</code></h6>
+Returns a formatted help description given by the options added to `LambdaOptions` and `FormattingConfig`.
 
   Refer to [`Keyword`](Keyword) for the members that describe an option.
 
-  Refer to [`FormatConfig`](FormatConfig) to control how the description is formatted.
+  Refer to [`FormattingConfig`](FormattingConfig) to control how the description is formatted.
 
 
 ----
