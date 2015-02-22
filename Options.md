@@ -10,7 +10,7 @@ public:
 	void <a href="#void-optionscharaddoption-keyword-const--keyword-func-const--func">AddOption</a> (Keyword const &amp; keyword, Func const &amp; func);
 
 	template &lt;typename StringIter&gt;
-	ParseContext<Char> <a href="#parsecontext-optionscharcreateparsecontext-stringiter-begin-stringiter-end-const">CreateParseContext</a> (StringIter begin, StringIter end) ;const;
+	ParseContext&lt;Char&gt; <a href="#parsecontext-optionscharcreateparsecontext-stringiter-begin-stringiter-end-const">CreateParseContext</a> (StringIter begin, StringIter end) ;const;
 
 	String <a href="#string-optionscharhelpdescription--const">HelpDescription</a> () const;
 
@@ -41,7 +41,7 @@ Adds an option to the `Options` object. When option parsing is performed, the ad
   * See also: [`Keyword`](Keyword)
 
 ----
-* <h6><code>ParseContext<Char> Options&lt;Char&gt;::CreateParseContext (StringIter begin, StringIter end) const</code></h6>
+* <h6><code>ParseContext&ltChar&gt; Options&lt;Char&gt;::CreateParseContext (StringIter begin, StringIter end) const</code></h6>
 Creates a new [`ParseContext`](ParseContext) for parsing the arguments given by the range `[begin, end)`.
 
 
