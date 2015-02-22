@@ -1,5 +1,5 @@
 <pre>template &lt;typename Char = char&gt;
-class LambdaOptions {
+class Options {
 public:
 	typedef Char char_type;
 	typedef std::basic_string&lt;Char&gt; String;
