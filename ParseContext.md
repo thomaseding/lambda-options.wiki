@@ -1,5 +1,5 @@
 <pre>template &lt;typename Char&gt;
-class LambdaOptions&lt;Char&gt;::ParseContext {
+class ParseContext&lt;Char&gt; {
 public:
 	ParseContext (ParseContext const &amp;) = delete;
 	void operator= (ParseContext const &amp;) = delete;
@@ -7,24 +7,24 @@ public:
 	ParseContext (ParseContext &amp;&amp; other);
 	ParseContext &amp; operator= (ParseContext &amp;&amp; other);
 
-	void <a href="#void-lambdaoptionscharparsecontextrun-">Run</a> ();
+	void <a href="#void-parsecontextcharrun-">Run</a> ();
 
-	std::vector&lt;String&gt; const &amp; <a href="#stdvectorstring-const--lambdaoptionscharparsecontextargs--const">Args</a> () const;
+	std::vector&lt;String&gt; const &amp; <a href="#stdvectorstring-const--parsecontextcharargs--const">Args</a> () const;
 };</pre>
 
 
-Objects of the `LambdaOptions<Char>::ParseContext` class are created by [`LambdaOptions<Char>::CreateParseContext`](LambdaOptions#lambdaoptionscharlambdaoptions-).
+Objects of the `ParseContext<Char>` class are created by [`Options<Char>::CreateParseContext`](Options#parsecontextchar-optionscharcreateparsecontext-stringiter-begin-stringiter-end-const).
 
 
 ----
-* <h6><code>void LambdaOptions&lt;Char&gt;::ParseContext::Run ()</code></h6>
-Runs the parse context against the arguments given by [`Args`](#stdvectorstring-const--lambdaoptionscharparsecontextargs--const) with the options added to the `LambdaOptions<Char>` instance that created this parse context.
+* <h6><code>void ParseContext&lt;Char&gt;::Run ()</code></h6>
+Runs the parse context against the arguments given by [`Args`](#stdvectorstring-const--parsecontextcharargs--const) with the options added to the `Options<Char>` instance that created this parse context.
 
   Throws [`lambda_options::ParseFailedException`](ParseFailedException) if not successful.
 
 
 ----
-* <h6><code>std::vector&lt;String&gt; const &amp; LambdaOptions&lt;Char&gt;::ParseContext::Args () const</code></h6>
+* <h6><code>std::vector&lt;String&gt; const &amp; ParseContext&lt;Char&gt;::Args () const</code></h6>
 Returns the arguments that were used to create this parse context.
 
-  Refer to [`LambdaOptions<Char>::CreateParseContext`](LambdaOptions#parsecontext-lambdaoptionscharcreateparsecontext-stringiter-begin-stringiter-end-const).
+  Refer to [`LambdaOptions<Char>::CreateParseContext`](Options#parsecontextchar-optionscharcreateparsecontext-stringiter-begin-stringiter-end-const).
