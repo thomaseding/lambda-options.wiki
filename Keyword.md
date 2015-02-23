@@ -2,7 +2,7 @@
 namespace lambda_options
 {
 	template <typename Char>
-	class Keyword::<Char> {
+	class Keyword {
 	public:
 		Keyword ();
 		explicit Keyword (Char shortName);
