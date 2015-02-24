@@ -4,6 +4,7 @@
 	class Options {
 	public:
 		<a href="#optionscharoptions-">Options</a> ();
+		<a href="">Options</a> (OptionsConfig const &amp; config);
 
 		template &lt;typename Func&gt;
 		void <a href="#void-optionscharaddoption-string-const--keyword-func-const--func">AddOption</a> (String const &amp; keyword, Func const &amp; func);
@@ -27,6 +28,11 @@
 * <h6><code>Options&lt;Char&gt;::Options ()</code></h6>
 Creates an empty `Options` object.
 
+
+----
+* <h6><code>Options&lt;Char&gt;::Options (OptionsConfig const &amp; config)</code></h6>
+Creates an empty `Options` object with the supplied configuration.
+  * See also: [OptionsConfig](OptionsConfig)
 
 ----
 * <h6><code>void Options&lt;Char&gt;::AddOption (String const &amp; keyword, Func const &amp; func)</code></h6>
