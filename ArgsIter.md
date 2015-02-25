@@ -25,4 +25,4 @@ namespace lambda_options
 }
 ```
 
-* See also: [`ParseState`](ParseState)
+* See also: [`ParseState<Char>`](ParseState)
