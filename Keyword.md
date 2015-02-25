@@ -13,6 +13,7 @@ namespace lambda_options
 
 	public:
 		std::vector<String> names;
+		std::vector<String> exactNames;
 		String desc;
 		String args;
 		String group;
