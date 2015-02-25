@@ -5,9 +5,10 @@ namespace lambda_options
 	class Keyword {
 	public:
 		Keyword ();
-		explicit Keyword (Char shortName);
-		explicit Keyword (String const & longName);
-		Keyword (String const & longName, Char shortName);
+		explicit Keyword (String const & name1);
+		Keyword (String const & name1, String const & name2);
+		Keyword (String const & name1, String const & name2, String const & name3);
+		Keyword (String const & name1, String const & name2, String const & name3, String const & name4);
 
 		bool NamesCollide (Keyword const & other) const;
 
