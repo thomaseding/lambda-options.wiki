@@ -17,4 +17,4 @@ namespace lambda_options
 }
 ```
 
-* See also: [`Parse`](Parse)
+* See also: [`Parse<Char, T>`](Parse)
