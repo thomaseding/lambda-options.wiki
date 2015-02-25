@@ -47,11 +47,11 @@ Adds an option to the `Options` object. When option parsing is performed, the ad
 
   * Throws [`lambda_options::OptionException`](OptionException) when the option to be added conflicts with an existing option.
 
-  * See also: [`Keyword&lt;Char&gt;`](Keyword)
+  * See also: [`Keyword<Char>`](Keyword)
 
 ----
 * <h6><code>ParseContext&lt;Char&gt; Options&lt;Char&gt;::CreateParseContext (StringIter begin, StringIter end) const</code></h6>
-Creates a new [`ParseContext`](ParseContext) for parsing the arguments given by the range `[begin, end)`.
+Creates a new [`ParseContext<Char>`](ParseContext) for parsing the arguments given by the range `[begin, end)`.
 
 
 ----
@@ -63,7 +63,7 @@ Equivalent to calling `HelpDescription(FormattingConfig())`.
 * <h6><code>String Options&lt;Char&gt;::HelpDescription (FormattingConfig const &amp; config) const</code></h6>
 Returns a formatted help description given by the options added to this object and `FormattingConfig`.
 
-  Refer to [`Keyword`](Keyword) for the members that describe an option.
+  Refer to [`Keyword<Char>`](Keyword) for the members that describe an option.
 
   Refer to [`FormattingConfig`](FormattingConfig) to control how the description is formatted.
 
