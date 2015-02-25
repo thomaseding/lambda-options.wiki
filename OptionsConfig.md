@@ -13,4 +13,5 @@ namespace lambda_options
 }
 ```
 
-See also: [KeywordStyle](KeywordStyle)
+* See also: [`KeywordStyle`](KeywordStyle)
+* See also: [`Options<Char>::Options`](Options#optionscharoptions-optionsconfig-const--config)
