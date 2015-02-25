@@ -26,4 +26,4 @@ Determines the maximum width of the output given by [`LambdaOptions<Char>::HelpD
 
 ----
 * <h6><code>std::vector&lt;String&gt; FormattingConfig&lt;Char&gt;::groupFilter</code></h6>
-If non-empty, [`LambdaOptions<Char>::HelpDescription`](LambdaOptions#string-lambdaoptionscharhelpdescription-formattingconfig-const--config-const) will only display [`Keyword`s](Keyword) if their `group` member is contained in `groupFilter`.
+If non-empty, [`LambdaOptions<Char>::HelpDescription`](LambdaOptions#string-lambdaoptionscharhelpdescription-formattingconfig-const--config-const) will only display [`Keyword`](Keyword)s if their `group` member is contained in `groupFilter`.
