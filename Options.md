@@ -10,7 +10,7 @@
 		void <a href="#void-optionscharaddoption-string-const--keyword-func-const--func">AddOption</a> (String const &amp; keyword, Func const &amp; func);
 
 		template &lt;typename Func&gt;
-		void <a href="#void-optionscharaddoption-keyword-const--keyword-func-const--func">AddOption</a> (Keyword&lt;Char&gt; const &amp; keyword, Func const &amp; func);
+		void <a href="#void-optionscharaddoption-keywordchar-const--keyword-func-const--func">AddOption</a> (Keyword&lt;Char&gt; const &amp; keyword, Func const &amp; func);
 
 		template &lt;typename StringIter&gt;
 		ParseContext&lt;Char&gt; <a href="#parsecontextchar-optionscharcreateparsecontext-stringiter-begin-stringiter-end-const">CreateParseContext</a> (StringIter begin, StringIter end) const;
