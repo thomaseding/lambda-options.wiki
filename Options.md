@@ -47,7 +47,7 @@ Adds an option to the `Options` object. When option parsing is performed, the ad
 
   * Throws [`lambda_options::OptionException`](OptionException) when the option to be added conflicts with an existing option.
 
-  * See also: [`Keyword&ltChar;&gt;`](Keyword)
+  * See also: [`Keyword&lt;Char&gt;`](Keyword)
 
 ----
 * <h6><code>ParseContext&lt;Char&gt; Options&lt;Char&gt;::CreateParseContext (StringIter begin, StringIter end) const</code></h6>
