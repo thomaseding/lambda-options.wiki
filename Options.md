@@ -10,7 +10,7 @@
 		void <a href="#void-optionscharaddoption-string-const--keyword-func-const--func">AddOption</a> (String const &amp; keyword, Func const &amp; func);
 
 		template &lt;typename Func&gt;
-		void <a href="#void-optionscharaddoption-keyword-const--keyword-func-const--func">AddOption</a> (Keyword&ltChar;&gt; const &amp; keyword, Func const &amp; func);
+		void <a href="#void-optionscharaddoption-keyword-const--keyword-func-const--func">AddOption</a> (Keyword&lt;Char&gt; const &amp; keyword, Func const &amp; func);
 
 		template &lt;typename StringIter&gt;
 		ParseContext&lt;Char&gt; <a href="#parsecontextchar-optionscharcreateparsecontext-stringiter-begin-stringiter-end-const">CreateParseContext</a> (StringIter begin, StringIter end) const;
@@ -40,7 +40,7 @@ Equivalent to calling `AddOption(Keyword(keyword), func)`.
 
 
 ----
-* <h6><code>void Options&lt;Char&gt;::AddOption (Keyword&ltChar;&gt; const &amp; keyword, Func const &amp; func)</code></h6>
+* <h6><code>void Options&lt;Char&gt;::AddOption (Keyword&lt;Char&gt; const &amp; keyword, Func const &amp; func)</code></h6>
 Adds an option to the `Options` object. When option parsing is performed, the added option will be matched if `keyword`'s name is matched and the following command-line arguments can be successfully parsed to the arguments `func` accepts. If the option is matched, `func` will be called with the parsed arguments.
 
   * `func` must return `void` or [`lambda_options::ParseResult`](ParseResult). If `func` returns `void`, it behaves as if `lambda_options::ParseResult::Accept` were returned.
