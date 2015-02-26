@@ -18,3 +18,6 @@ namespace lambda_options
 ```
 
 * See also: [`Parse<Char, T>`](Parse)
+
+
+If `HasValidObject()` is true, the `T` object will de deconstructed when the `Maybe` object is destructed.
