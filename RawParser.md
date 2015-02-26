@@ -20,7 +20,7 @@ This class is already specialized for the following types `T` with `Char = char 
 * `double`
 * `Char`
 * `std::basic_string<Char>`
-* `std::array<T, N>`
+* `std::array<Elem, N>`
 * `lambda_options::ParseState<Char>` (Special: See [`ParseState`](ParseState))
 
 
