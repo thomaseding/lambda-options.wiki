@@ -26,5 +26,5 @@ This class is already specialized for the following types `T` with `Char = char 
 
 ----
 * <h6><code>bool lambda_options::RawParser&lt;Char, T&gt;::operator() (ParseState&lt;Char&gt; &amp; parseState, void * rawMemory)</code></h6>
-Placement-new constructs an object `T` into `rawMemory` if this function returns `true`. If this function returns `false`, `rawMemory` must not have any alive objects constructed in it at the point of return.
+Placement-new constructs an object `T` into `rawMemory` if this function returns `true`. It is then the caller's responsibility to destruct the object. If this function returns `false`, `rawMemory` must not have any alive objects constructed in it at the point of return.
   * See also: [`ParseState`](ParseState).
