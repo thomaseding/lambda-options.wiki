@@ -2,6 +2,10 @@ Note: Documentation is still a work in progress, but it is fairly complete.
 
 <pre>namespace lambda_options
 {
+	namespace <a href="with_char">with_char</a> {
+		// typedefs with template (Char) filled in with (char).
+	}
+
 	class <a href="Options">Options</a>&lt;Char&gt;;
 	class <a href="OptionsConfig">OptionsConfig</a>&lt;Char&gt;;
 	class <a href="ParseContext">ParseContext</a>&lt;Char&gt;;
