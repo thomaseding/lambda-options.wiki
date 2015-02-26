@@ -8,7 +8,7 @@ namespace lambda_options
 
 Equivalent to calling `RawParser()(parseState, rawMemory)`.
 
-You probably don't want to call this function directly. Instead you should call the `lambda_options::Parse` function.
+You usually would not want to call this function directly. Normally you would use `lambda_options::Parse` Instead.
 
 * See also: [`RawParser<Char, T>`](RawParser)
 * See also: [`Parse<Char, T>`](Parse)
