@@ -8,8 +8,6 @@ namespace lambda_options
 		explicit Keyword (String const & name1);
 		Keyword (String const & name1, String const & name2);
 
-		bool NamesCollide (Keyword const & other) const;
-
 	public:
 		std::vector<String> names;      // Subject to KeywordStyle
 		std::vector<String> exactNames; // Not subject to KeywordStyle
