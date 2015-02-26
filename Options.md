@@ -43,8 +43,8 @@ Equivalent to calling `AddOption(Keyword(keyword), func)`.
 * <h6><code>void Options&lt;Char&gt;::AddOption (Keyword&lt;Char&gt; const &amp; keyword, Func const &amp; func)</code></h6>
 Adds an option to the `Options` object. When option parsing is performed, the added option will be matched if `keyword`'s name is matched and the following command-line arguments can be successfully parsed to the arguments `func` accepts. If the option is matched, `func` will be called with the parsed arguments.
 
-  In the case where multiple added options can be matched, one one will be called. The precedence rules are the following. (Ties are broken by going down this list.)
-    1. Named `Keyword`s have priority than those without names.
+  In the case where multiple added options can be matched, only one will be called. The precedence rules are the following. (Ties are broken by going down this list.)
+    1. Named `Keyword`s have priority over those without names.
     2. Higher function arities have priority.
     3. Options added before others have priority.
 
