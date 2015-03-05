@@ -7,7 +7,7 @@ Note: Documentation is still a work in progress, but it is fairly complete.
 	}
 
 	class <a href="Options">Options</a>&lt;Char&gt;;
-	class <a href="OptionsConfig">OptionsConfig</a>&lt;Char&gt;;
+	class <a href="OptionsConfig">OptionsConfig</a>;
 	class <a href="ParseContext">ParseContext</a>&lt;Char&gt;;
 	class <a href="Keyword">Keyword</a>&lt;Char&gt;;
 	class <a href="FormattingConfig">FormattingConfig</a>&lt;Char&gt;;
