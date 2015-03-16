@@ -23,7 +23,7 @@ Objects of the `ParseContext<Char>` class are created by [`Options<Char>::Create
 * <h6><code>void ParseContext&lt;Char&gt;::Run ()</code></h6>
 Runs the parse context against the arguments given by [`Args`](#stdvectorstring-const--parsecontextcharargs--const) with the options added to the `Options<Char>` instance that created this parse context.
 
-  Throws [`lambda_options::ParseFailedException`](ParseFailedException) if not successful.
+  Throws [`ParseFailedException<Char>`](ParseFailedException) if not successful.
 
 
 ----
