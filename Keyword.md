@@ -8,12 +8,18 @@ namespace lambda_options
 		explicit Keyword (String const & name1);
 		Keyword (String const & name1, String const & name2);
 
+		Keyword & Name (String const & name);
+		Keyword & ExactName (String const & exactName);
+		Keyword & Text (String const & text);
+		Keyword & ArgText (String const & argText);
+		Keyword & HelpGroup (String const & helpGroup);
+
 	public:
 		std::vector<String> names;      // Subject to KeywordStyle
 		std::vector<String> exactNames; // Not subject to KeywordStyle
-		String desc;                    // For Options<Char>::HelpDescription
-		String args;                    // For Options<Char>::HelpDescription
-		String group;                   // For Options<Char>::HelpDescription
+		String text;                    // For Options<Char>::HelpDescription
+		String argText;                 // For Options<Char>::HelpDescription
+		String helpGroup;               // For Options<Char>::HelpDescription
 	};
 }
 ```
