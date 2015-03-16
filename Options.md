@@ -50,7 +50,7 @@ Adds an option to the `Options` object. When option parsing is performed, the ad
 
   * `func` must return `void` and is allowed to throw exceptions.
 
-  * Throws [`lambda_options::OptionException`](OptionException) when the option to be added conflicts with an existing option. Options are defined to conflict if their keyword names overlap and their function arities are the same.
+  * Throws [`OptionException`](OptionException) when the option to be added conflicts with an existing option. Options are defined to conflict if their keyword names overlap and their function arities are the same.
 
   * See also: [`Keyword<Char>`](Keyword)
 
