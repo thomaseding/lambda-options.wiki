@@ -48,7 +48,7 @@ Adds an option to the `Options` object. When option parsing is performed, the ad
     2. Higher function arities have priority.
     3. Options added before others have priority.
 
-  * `func` must return `void` or [`lambda_options::ParseResult`](ParseResult). If `func` returns `void`, it behaves as if `lambda_options::ParseResult::Accept` were returned.
+  * `func` must return `void` and is allowed to throw exceptions.
 
   * Throws [`lambda_options::OptionException`](OptionException) when the option to be added conflicts with an existing option. Options are defined to conflict if their keyword names overlap and their function arities are the same.
 
