@@ -7,7 +7,7 @@
 
 	public:
 		size_t <a href="#size_t-formattingconfigcharmaxwidth">maxWidth</a>;
-		std::vector&lt;String&gt; <a href="#stdvectorstring-formattingconfigchargroupfilter">groupFilter</a>;
+		std::vector&lt;String&gt; <a href="#stdvectorstring-formattingconfigcharhelpgroupfilter">helpGroupFilter</a>;
 	};
 }</pre>
 
@@ -25,5 +25,5 @@ Determines the maximum width of the output given by [`LambdaOptions<Char>::HelpD
 
 
 ----
-* <h6><code>std::vector&lt;String&gt; FormattingConfig&lt;Char&gt;::groupFilter</code></h6>
-If non-empty, [`LambdaOptions<Char>::HelpDescription`](LambdaOptions#string-lambdaoptionscharhelpdescription-formattingconfig-const--config-const) will only display [`Keyword`](Keyword)s if their `group` member is contained in `groupFilter`.
+* <h6><code>std::vector&lt;String&gt; FormattingConfig&lt;Char&gt;::helpGroupFilter</code></h6>
+If non-empty, [`LambdaOptions<Char>::HelpDescription`](LambdaOptions#string-lambdaoptionscharhelpdescription-formattingconfig-const--config-const) will only display [`Keyword`](Keyword)s if their `helpGroup` member is contained in `helpGroupFilter`.
