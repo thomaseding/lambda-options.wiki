@@ -15,7 +15,7 @@ Note: Documentation is still a work in progress, but it is fairly complete.
 	class <a href="Exception">Exception</a>;
 	class <a href="IteratorException">IteratorException</a>;
 	class <a href="OptionException">OptionException</a>;
-	class <a href="ParseFailedException">ParseFailedException</a>;
+	class <a href="ParseFailedException">ParseFailedException</a>&lt;Char, T&gt;;
 
 	enum class <a href="KeywordStyle">KeywordStyle</a>;
 	enum class <a href="MatchFlags">MatchFlags</a>;
