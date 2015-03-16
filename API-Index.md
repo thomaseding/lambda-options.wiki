@@ -18,7 +18,7 @@ Note: Documentation is still a work in progress, but it is fairly complete.
 	class <a href="ParseFailedException">ParseFailedException</a>;
 
 	enum class <a href="KeywordStyle">KeywordStyle</a>;
-	enum class <a href="ParseResult">ParseResult</a>;
+	enum class <a href="MatchFlags">MatchFlags</a>;
 
 	class <a href="ArgsIter">ArgsIter</a>&lt;Char&gt;;
 	class <a href="ParseState">ParseState</a>&lt;Char&gt;;
