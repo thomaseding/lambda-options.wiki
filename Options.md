@@ -74,5 +74,5 @@ Returns a formatted help description given by the options added to this object a
 
 
 ----
-* <h6><code>void Options&lt;Char&gt;::SetGroupPriority (String const &amp; group, int priority)</code></h6>
-When determining the order that `Keyword`s are displayed through `HelpDescription`, they are grouped by their according `group` member's priority. Lower priority values are displayed before higher priority values. If a group has no priority, it is defaulted to `0`.
+* <h6><code>void Options&lt;Char&gt;::SetGroupPriority (String const &amp; helpGroup, int priority)</code></h6>
+When determining the order that `Keyword`s are displayed through `HelpDescription`, they are grouped by their according `helpGroup` member's priority. Lower priority values are displayed before higher priority values. If a group has no priority, it is defaulted to `0`.
