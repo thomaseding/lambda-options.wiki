@@ -12,7 +12,7 @@
 }</pre>
 
 
-* See also: [Options<Char>::HelpDescription](Options#string-optionscharhelpdescription-formattingconfig-const--config-const)
+* See also: [`Options<Char>::HelpDescription`](Options#string-optionscharhelpdescription-formattingconfig-const--config-const)
 
 ----
 * <h6><code>FormattingConfig&lt;Char&gt;::FormattingConfig ()</code></h6>
